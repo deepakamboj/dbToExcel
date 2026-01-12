@@ -1,4 +1,4 @@
-package com.ApachePOI.DBToExcel.studentController;
+package com.ApachePOI.DBToExcel.Controller;
 
 
 import com.ApachePOI.DBToExcel.service.StudentService;
